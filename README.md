@@ -9,7 +9,7 @@ This project focuses on analyzing customer behavior in an e-commerce setting to 
 - Cleaned and preprocessed raw e-commerce dataset using **Python (Pandas)**
 - Performed **Exploratory Data Analysis (EDA)** to identify trends and patterns
 - Used **SQL** for structured querying and deeper insights
-- Created visualizations to effectively communicate findings
+- Created visualizations to effectively communicate findings with POWER BI
 
 ---
 
@@ -27,7 +27,7 @@ This project focuses on analyzing customer behavior in an e-commerce setting to 
 - **Programming Language:** Python  
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn  
 - **Database / Querying:** SQL  
-- **Visualization:** Data visualization libraries (Matplotlib, Seaborn)  
+- **Visualization:** Data visualization libraries (Matplotlib, Seaborn) and POWER BI
 
 ---
 
